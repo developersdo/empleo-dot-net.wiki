@@ -1,3 +1,4 @@
 Bienvenidos al Wiki. 
 
-Aquí todos los recursos disponibles para comenzar a trabajar en el proyecto
+* [Lista de Recursos de Aprendizaje]
+* [Sesiones de Trabajo Previas]

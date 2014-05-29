@@ -9,6 +9,7 @@ Viernes 30 de Mayo, 7 PM
   * Estrategias de Merging
   * Rebase
   * Manejando conflictos
+  * Labels (para que vayamos marcando las iteraciones semanales)
 * Aprendiendo MVC
   * Definiendo Entidades
   * Entity Framework Code First

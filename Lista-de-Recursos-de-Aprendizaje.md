@@ -8,4 +8,4 @@
 * [git Tutorials and Training - Attlasian](https://www.atlassian.com/git/tutorial)
 
 ####Entity Framework
-* https://github.com/developersdo/learning/tree/master/DOT_NET/c_sharp_lang (donde dice `Acceso a Datos`)
+* [Devs.do C#](https://github.com/developersdo/learning/tree/master/DOT_NET/c_sharp_lang) (donde dice `Acceso a Datos`)

@@ -1,4 +1,4 @@
-####ASP.NET y C#
+####ASP.NET y C Sharp
 * [Repositorio de Learning de DevelopersDO](https://github.com/developersdo/learning/tree/master/DOT_NET)
 
 ####Git

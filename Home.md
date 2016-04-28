@@ -1,10 +1,3 @@
-Bienvenidos al Wiki. 
+# Emplea.do Wiki
 
-* [Lista de Recursos de Aprendizaje](Lista-de-Recursos-de-Aprendizaje)
-* [Sesiones de Trabajo Previas](Sesiones-de-Trabajo-Previas)
-
-### Próxima sesión de trabajo
-Miércoles 4 de Junio, 7 PM
-* Entity Framework - Fluent API
-* Compleción de Issues de la primera semana
-* Refactorings
+This wiki contains additional development information about the project, this information is separated in pages that you can see in the right side. 
